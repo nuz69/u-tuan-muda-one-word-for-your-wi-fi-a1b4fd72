@@ -1,3 +1,8 @@
+"""
+Winning entry 'Gaslit' captures the psychological torment of four full signal bars
+while web pages mysteriously time out, making reality itself feel like it's buffering.
+"""
+
 import os
 
 def main():
